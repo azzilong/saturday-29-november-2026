@@ -1,8 +1,8 @@
 # Sunday 29 November 2026 — The World in One Page · 35 dated stories, 9 regions
 
-[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/c/news-image-20261129)
-[![rank](https://make.fun/badge/news-image-20261129/azzilong/sunday-29-november-2026/rank.svg)](https://make.fun/c/news-image-20261129)
-[![reward](https://make.fun/badge/news-image-20261129/azzilong/sunday-29-november-2026/reward.svg)](https://make.fun/c/news-image-20261129)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/azzilong/saturday-29-november-2026/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/azzilong/saturday-29-november-2026/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 Sum up 29 November's world news in one image: **35 dated stories, 9 regions, 13 fields** — Spain votes in a snap election, Iran says two more tankers hit mines off Hormuz, and Taiwan's final count (KMT 11, DPP 10; the nuclear referendum passes).
 
